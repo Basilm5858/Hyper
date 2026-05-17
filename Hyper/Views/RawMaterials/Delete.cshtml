@@ -1,0 +1,49 @@
+﻿@model RawMaterial
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-6">
+
+        <div class="card border-0 shadow-lg rounded-4">
+
+            <div class="card-body p-5 text-center">
+
+                <i class="fa-solid fa-trash text-danger mb-4"
+                   style="font-size:70px;"></i>
+
+                <h2 class="fw-bold mb-3">
+
+                    Delete Material
+
+                </h2>
+
+                <p class="text-muted mb-4">
+
+                    Are you sure you want to delete
+                    <strong>@Model.Name</strong> ?
+
+                </p>
+
+                <form asp-action="Delete">
+
+                    <input type="hidden" asp-for="Id" />
+
+                    <button class="btn btn-danger px-5 py-2 rounded-3">
+
+                        Yes Delete
+
+                    </button> |
+                    <a asp-action="Index"
+                       class="btn btn-secondary px-5 py-2 rounded-3">
+                        Cancel
+                    </a>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

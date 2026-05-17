@@ -1,0 +1,41 @@
+﻿@model Hyper.Models.User
+
+<div class="container mt-4">
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow border-0 rounded-3">
+
+                <div class="card-header bg-info text-white">
+                    <h4>User Details</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <h5 class="mb-3">@Model.Name</h5>
+
+                    <p><strong>Role:</strong> @Model.Role</p>
+                    <p><strong>Phone:</strong> @Model.Phone</p>
+                    <p><strong>Fingerprint:</strong> @Model.fingerprint_number</p>
+
+                    <hr />
+
+                    <a asp-action="Edit" asp-route-id="@Model.Id"
+                       class="btn btn-warning text-white">
+                        Edit
+                    </a>
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary">
+                        Back
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>

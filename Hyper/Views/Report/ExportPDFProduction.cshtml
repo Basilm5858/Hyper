@@ -1,0 +1,157 @@
+﻿@* ============================= *@
+@* PDF : Production Report *@
+@* Views/Reports/ProductionPDF.cshtml *@
+@* ============================= *@
+
+@model IEnumerable<Hyper.Models.ProductionOrder>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <title>
+        Production Report
+    </title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            padding: 30px;
+            color: #111827;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #111827;
+            color: white;
+            padding: 14px;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .badge {
+            color: white;
+            padding: 6px 12px;
+            border-radius: 30px;
+            font-size: 13px;
+        }
+
+        .completed {
+            background: #059669;
+        }
+
+        .pending {
+            background: #d97706;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>
+        Hyper Factory
+    </h1>
+
+    <p>
+        Production Report
+    </p>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Product</th>
+                <th>Quantity</th>
+                <th>Status</th>
+                <th>Start</th>
+                <th>End</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>@item.Id</td>
+
+                    <td>@item.Product.Name</td>
+
+                    <td>@item.QuantityToProduce</td>
+
+                    <td>
+
+                        @if (item.Status == "Completed")
+                        {
+                            <span class="badge completed">
+
+                                Completed
+
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge pending">
+
+                                Pending
+
+                            </span>
+                        }
+
+                    </td>
+
+                    <td>@item.StartDate.ToShortDateString()</td>
+
+                    <td>
+
+                        @(item.EndDate.HasValue
+                            ? item.EndDate.Value.ToShortDateString()
+                            : "Not Finished")
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</body>
+
+</html>

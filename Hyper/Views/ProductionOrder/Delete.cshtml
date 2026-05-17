@@ -1,0 +1,121 @@
+﻿@model Hyper.Models.ProductionOrder
+
+@{
+    ViewData["Title"] = "Delete Production Order";
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-6">
+
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+
+            <!-- Header -->
+
+            <div class="bg-danger text-white p-4 text-center">
+
+                <i class="fa-solid fa-trash mb-3"
+                   style="font-size:60px;"></i>
+
+                <h2 class="fw-bold mb-1">
+
+                    Delete Production Order
+
+                </h2>
+
+                <p class="mb-0">
+
+                    This action cannot be undone
+
+                </p>
+
+            </div>
+
+            <!-- Body -->
+
+            <div class="card-body p-5">
+
+                <div class="alert alert-light border rounded-4 p-4">
+
+                    <div class="mb-4">
+
+                        <small class="text-muted">
+                            Product
+                        </small>
+
+                        <h5 class="fw-bold">
+                            @Model.Product.Name
+                        </h5>
+
+                    </div>
+
+                    <div class="mb-4">
+
+                        <small class="text-muted">
+                            Quantity To Produce
+                        </small>
+
+                        <h5 class="fw-bold">
+                            @Model.QuantityToProduce
+                        </h5>
+
+                    </div>
+
+                    <div class="mb-4">
+
+                        <small class="text-muted">
+                            Status
+                        </small>
+
+                        <h5 class="fw-bold">
+                            @Model.Status
+                        </h5>
+
+                    </div>
+
+                    <div>
+
+                        <small class="text-muted">
+                            Start Date
+                        </small>
+
+                        <h5 class="fw-bold">
+                            @Model.StartDate.ToShortDateString()
+                        </h5>
+
+                    </div>
+
+                </div>
+
+                <form asp-action="Delete">
+
+                    <input type="hidden" asp-for="Id" />
+
+                    <div class="d-flex gap-3 mt-4">
+
+                        <button type="submit"
+                                class="btn btn-danger px-5 py-3 rounded-3 w-100">
+
+                            <i class="fa-solid fa-trash me-2"></i>
+                            Delete
+
+                        </button>
+
+                        <a asp-action="Index"
+                           class="btn btn-light border px-5 py-3 rounded-3 w-100">
+
+                            Cancel
+
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

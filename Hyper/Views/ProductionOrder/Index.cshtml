@@ -1,0 +1,213 @@
+﻿@model IEnumerable<Hyper.Models.ProductionOrder>
+
+@{
+    ViewData["Title"] = "Production Orders";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+    <div>
+
+        <h2 class="fw-bold mb-1">
+            Production Orders
+        </h2>
+
+        <p class="text-muted mb-0">
+            Manage factory production workflow
+        </p>
+
+    </div>
+
+    <a asp-action="Create"
+       class="btn btn-primary px-4 py-2 rounded-3 shadow-sm">
+
+        <i class="fa-solid fa-plus me-2"></i>
+        Create Order
+
+    </a>
+
+</div>
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+
+        @TempData["Success"]
+
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+
+        @TempData["Error"]
+
+    </div>
+}
+<div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+
+    <div class="card-body p-0">
+
+        <table class="table table-hover align-middle mb-0">
+
+            <thead class="table-dark">
+
+                <tr>
+
+                    <th class="ps-4">#</th>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Status</th>
+                    <th>Start Date</th>
+                    <th class="text-center">Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                @foreach (var item in Model)
+                {
+                    <tr>
+
+                        <td class="ps-4 fw-bold text-primary">
+                            #@item.Id
+                        </td>
+
+                        <td>
+
+                            <div class="d-flex align-items-center gap-3">
+
+                                <div class="product-icon">
+                                    <i class="fa-solid fa-box"></i>
+                                </div>
+
+                                <div>
+
+                                    <h6 class="mb-0 fw-semibold">
+                                        @item.Product.Name
+                                    </h6>
+
+                                    <small class="text-muted">
+                                        Product
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                        <td>
+
+                            <span class="badge bg-primary fs-6 px-3 py-2 rounded-pill">
+
+                                @item.QuantityToProduce
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            @if (item.Status == "Pending")
+                            {
+                                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill">
+                                    Pending
+                                </span>
+                            }
+                            else if (item.Status == "Completed")
+                            {
+                                <span class="badge bg-success px-3 py-2 rounded-pill">
+                                    Completed
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary px-3 py-2 rounded-pill">
+                                    @item.Status
+                                </span>
+                            }
+
+                        </td>
+
+                        <td>
+
+                            @item.StartDate.ToShortDateString()
+
+                        </td>
+
+                        <td>
+
+                            <div class="d-flex justify-content-center gap-2">
+
+                                <a asp-action="Edit"
+                                   asp-route-id="@item.Id"
+                                   class="btn btn-warning btn-sm rounded-3 px-3">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                </a>
+
+                                <a asp-action="Details"
+                                   asp-route-id="@item.Id"
+                                   class="btn btn-info btn-sm rounded-3 px-3 text-white">
+
+                                    <i class="fa-solid fa-eye"></i>
+
+                                </a>
+
+                                <a asp-action="Delete"
+                                   asp-route-id="@item.Id"
+                                   class="btn btn-danger btn-sm rounded-3 px-3">
+
+                                    <i class="fa-solid fa-trash"></i>
+
+                                </a>
+                                <a asp-action="StartProduction"
+                                   asp-route-id="@item.Id"
+                                   class="btn btn-success btn-sm rounded-3 px-3">
+
+                                    <i class="fa-solid fa-play"></i>
+
+                                </a>
+                            </div>
+
+                        </td>
+
+                    </tr>
+                }
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<style>
+
+    .product-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 14px;
+        background: #2563eb;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+    }
+
+    table tbody tr {
+        transition: .2s;
+    }
+
+    table tbody tr:hover {
+        background: #f8fafc;
+        transform: scale(1.005);
+    }
+
+</style>

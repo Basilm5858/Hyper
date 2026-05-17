@@ -1,0 +1,72 @@
+﻿@model Product
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-7">
+
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+
+            <img src="~/images/@Model.ImageUrl"
+                 asp-append-version="true"
+                 class="card-img-top"
+                 height="220"
+                 style="object-fit:cover;">
+
+            <div class="card-body p-5">
+
+                <h2 class="fw-bold mb-3">
+                    @Model.Name
+                </h2>
+
+                <p class="text-muted mb-4">
+                    @Model.Description
+                </p>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <div class="info-box">
+
+                            <small>Selling Price</small>
+
+                            <h5>@Model.SellingPrice EGP</h5>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <div class="info-box">
+
+                            <small>Production Cost</small>
+
+                            <h5>@Model.ProductionCost EGP</h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mt-3">
+
+                    <small>Stock Quantity</small>
+
+                    <h5>@Model.QuantityInStock</h5>
+
+                </div>
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary px-5 py-2 rounded-3">
+                    Edit
+                </a> |
+                <a asp-action="Index" class="btn btn-secondary px-4 py-2 rounded-3">
+                    Back To Products
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

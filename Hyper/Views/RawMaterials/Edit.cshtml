@@ -1,0 +1,102 @@
+﻿@model RawMaterial
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-8">
+
+        <div class="card border-0 shadow-lg rounded-4">
+
+            <div class="card-body p-5">
+
+                <h2 class="fw-bold text-warning mb-4">
+                    Edit Material
+                </h2>
+
+                <form asp-action="Edit">
+
+                    <input type="hidden" asp-for="Id" />
+
+                    <div class="mb-4">
+
+                        <label class="form-label">
+                            Material Name
+                        </label>
+
+                        <input asp-for="Name"
+                               class="form-control form-control-lg rounded-3" />
+
+                    </div>
+
+                    <div class="mb-4">
+
+                        <label class="form-label">
+                            Unit
+                        </label>
+
+                        <select asp-for="Unit"
+                                class="form-select rounded-3">
+
+                            <option>Kg</option>
+                            <option>Liter</option>
+                            <option>Piece</option>
+                            <option>Meter</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-md-6">
+
+                            <div class="mb-4">
+
+                                <label class="form-label">
+                                    Quantity
+                                </label>
+
+                                <input asp-for="QuantityAvailable"
+                                       class="form-control rounded-3" />
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <div class="mb-4">
+
+                                <label class="form-label">
+                                    Unit Price
+                                </label>
+
+                                <input asp-for="UnitPrice"
+                                       class="form-control rounded-3" />
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <button class="btn btn-warning px-5 py-2 rounded-3">
+
+                        Update Material
+
+                    </button> |
+                    <a asp-action="Index"
+                       class="btn btn-secondary px-5 py-2 rounded-3">
+
+                        Cancel
+
+                    </a>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

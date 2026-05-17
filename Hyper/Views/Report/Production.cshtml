@@ -1,0 +1,301 @@
+﻿@model IEnumerable<Hyper.Models.ProductionOrder>
+
+@{
+    ViewData["Title"] = "Production Report";
+}
+
+<div class="container-fluid">
+
+    <!-- Header -->
+
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+
+        <div>
+
+            <h1 class="fw-bold">
+
+                Production Report
+
+            </h1>
+
+            <p class="text-muted mb-0">
+
+                Analyze production orders and operations
+
+            </p>
+
+        </div>
+
+        <div class="d-flex gap-2">
+
+            <a asp-action="ExportPDFProduction"
+               class="btn btn-primary rounded-3 px-4">
+
+                <i class="fa-solid fa-file-pdf me-2"></i>
+                Export PDF
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Stats -->
+
+    <div class="row g-4 mb-5">
+
+        <div class="col-lg-4">
+
+            <div class="report-card blue-card">
+
+                <div>
+
+                    <p>Total Orders</p>
+
+                    <h2>@Model.Count()</h2>
+
+                </div>
+
+                <i class="fa-solid fa-industry"></i>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4">
+
+            <div class="report-card green-card">
+
+                <div>
+
+                    <p>Completed Orders</p>
+
+                    <h2>@Model.Count(x => x.Status == "Completed")</h2>
+
+                </div>
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4">
+
+            <div class="report-card orange-card">
+
+                <div>
+
+                    <p>Pending Orders</p>
+
+                    <h2>@Model.Count(x => x.Status == "Pending")</h2>
+
+                </div>
+
+                <i class="fa-solid fa-clock"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Table -->
+
+    <div class="card border-0 shadow-lg rounded-5 overflow-hidden">
+
+        <div class="card-body p-0">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle mb-0">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th class="ps-4">#</th>
+
+                            <th>Product</th>
+
+                            <th>Quantity</th>
+
+                            <th>Status</th>
+
+                            <th>Start Date</th>
+
+                            <th>End Date</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+
+                                <td class="ps-4 fw-bold text-primary">
+
+                                    #@item.Id
+
+                                </td>
+
+                                <td>
+
+                                    <div class="d-flex align-items-center gap-3">
+
+                                        <div class="product-icon">
+
+                                            <i class="fa-solid fa-box"></i>
+
+                                        </div>
+
+                                        <div>
+
+                                            <h6 class="fw-bold mb-0">
+
+                                                @item.Product.Name
+
+                                            </h6>
+
+                                            <small class="text-muted">
+
+                                                Production Product
+
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="badge bg-secondary px-3 py-2 rounded-pill">
+
+                                        @item.QuantityToProduce
+
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    @if (item.Status == "Completed")
+                                    {
+                                        <span class="badge bg-success px-3 py-2 rounded-pill">
+
+                                            Completed
+
+                                        </span>
+                                    }
+                                    else if (item.Status == "Pending")
+                                    {
+                                        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill">
+
+                                            Pending
+
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-primary px-3 py-2 rounded-pill">
+
+                                            @item.Status
+
+                                        </span>
+                                    }
+
+                                </td>
+
+                                <td>
+
+                                    @item.StartDate.ToShortDateString()
+
+                                </td>
+
+                                <td>
+
+                                    @(item.EndDate.HasValue
+                                        ? item.EndDate.Value.ToShortDateString()
+                                        : "Not Finished")
+
+                                </td>
+
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+    body {
+        background: #f4f7fb;
+    }
+
+    .report-card {
+        padding: 30px;
+        border-radius: 28px;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 15px 35px rgba(0,0,0,.08);
+    }
+
+        .report-card h2 {
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        .report-card i {
+            font-size: 40px;
+        }
+
+    .blue-card {
+        background: linear-gradient(135deg,#2563eb,#1e40af);
+    }
+
+    .green-card {
+        background: linear-gradient(135deg,#10b981,#047857);
+    }
+
+    .orange-card {
+        background: linear-gradient(135deg,#f59e0b,#d97706);
+    }
+
+    .product-icon {
+        width: 55px;
+        height: 55px;
+        border-radius: 16px;
+        background: #2563eb;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+    }
+
+    table tbody tr {
+        transition: .2s;
+    }
+
+        table tbody tr:hover {
+            background: #f8fafc;
+            transform: scale(1.002);
+        }
+
+</style>

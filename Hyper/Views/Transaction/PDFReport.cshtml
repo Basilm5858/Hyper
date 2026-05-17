@@ -1,0 +1,277 @@
+﻿@model IEnumerable<Hyper.Models.InventoryTransaction>
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <title>
+        Inventory Transactions Report
+    </title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            color: #222;
+        }
+
+        .header {
+            margin-bottom: 30px;
+            border-bottom: 3px solid #0d6efd;
+            padding-bottom: 15px;
+        }
+
+            .header h1 {
+                margin: 0;
+                font-size: 32px;
+                color: #0d6efd;
+            }
+
+            .header p {
+                margin-top: 8px;
+                color: #666;
+                font-size: 14px;
+            }
+
+        .info-box {
+            margin-bottom: 25px;
+            padding: 15px;
+            background: #f5f7fa;
+            border-radius: 10px;
+        }
+
+            .info-box strong {
+                color: #0d6efd;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        thead {
+            background: #0d6efd;
+            color: white;
+        }
+
+            thead th {
+                padding: 14px;
+                text-align: left;
+                font-size: 14px;
+            }
+
+        tbody td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            font-size: 13px;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .badge-in {
+            background: #198754;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .badge-out {
+            background: #dc3545;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .badge-other {
+            background: #6c757d;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <h1>
+            Hyper Factory System
+        </h1>
+
+        <p>
+            Inventory Transactions Report
+        </p>
+
+    </div>
+
+    <!-- Info -->
+
+    <div class="info-box">
+
+        <strong>Generated At:</strong>
+
+        @DateTime.Now.ToString("dd MMM yyyy - hh:mm tt")
+
+        <br />
+
+        <strong>Total Transactions:</strong>
+
+        @Model.Count()
+
+    </div>
+
+    <!-- Table -->
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>#</th>
+
+                <th>Type</th>
+
+                <th>Product / Material</th>
+
+                <th>Quantity</th>
+
+                <th>Date</th>
+
+                <th>Notes</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <!-- ID -->
+
+                    <td>
+                        #@item.Id
+                    </td>
+
+                    <!-- Type -->
+
+                    <td>
+
+                        @if (item.Type == "ProductionIn")
+                        {
+                            <span class="badge-in">
+
+                                Production In
+
+                            </span>
+                        }
+                        else if (item.Type == "ProductionOut")
+                        {
+                            <span class="badge-out">
+
+                                Production Out
+
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge-other">
+
+                                @item.Type
+
+                            </span>
+                        }
+
+                    </td>
+
+                    <!-- Product / Material -->
+
+                    <td>
+
+                        @(item.Product != null
+                            ? item.Product.Name
+                            : item.RawMaterial.Name)
+
+                    </td>
+
+                    <!-- Quantity -->
+
+                    <td>
+
+                        @item.Quantity
+
+                    </td>
+
+                    <!-- Date -->
+
+                    <td>
+
+                        @item.TransactionDate.ToString("dd/MM/yyyy")
+
+                        <br />
+
+                        <small>
+
+                            @item.TransactionDate.ToString("hh:mm tt")
+
+                        </small>
+
+                    </td>
+
+                    <!-- Notes -->
+
+                    <td>
+
+                        @(string.IsNullOrEmpty(item.Notes)
+                            ? "No Notes"
+                            : item.Notes)
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+    <!-- Footer -->
+
+    <div class="footer">
+
+        Generated By Hyper Factory ERP System
+
+    </div>
+
+</body>
+
+</html>

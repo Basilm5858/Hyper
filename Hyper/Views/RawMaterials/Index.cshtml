@@ -1,0 +1,99 @@
+﻿@model IEnumerable<RawMaterial>
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+    <div>
+        <h2 class="fw-bold">Raw Materials</h2>
+        <p class="text-muted">Manage factory materials</p>
+    </div>
+
+    <a asp-action="Create"
+       class="btn btn-primary rounded-3 px-4 py-2">
+
+        <i class="fa-solid fa-plus"></i>
+        Add Material
+
+    </a>
+
+</div>
+
+<div class="row">
+
+    @foreach (var item in Model)
+    {
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card border-0 shadow-sm rounded-4 material-card mb-4">
+
+                <div class="card-body p-4">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <div>
+
+                            <h4 class="fw-bold mb-1">
+                                @item.Name
+                            </h4>
+
+                            <span class="text-muted">
+                                Unit: @item.Unit
+                            </span>
+
+                        </div>
+
+                        <div class="badge bg-success fs-6">
+                            @item.QuantityAvailable
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between mb-3">
+
+                        <span class="text-muted">
+                            Unit Price
+                        </span>
+
+                        <strong>
+                            @item.UnitPrice EGP
+                        </strong>
+
+                    </div>
+
+                    <div class="d-flex gap-2 mt-4">
+
+                        <a asp-action="Details"
+                           asp-route-id="@item.Id"
+                           class="btn btn-outline-primary w-100 rounded-3">
+
+                            Details
+
+                        </a>
+
+                        <a asp-action="Edit"
+                           asp-route-id="@item.Id"
+                           class="btn btn-warning w-100 rounded-3">
+
+                            Edit
+
+                        </a>
+
+                        <a asp-action="Delete"
+                           asp-route-id="@item.Id"
+                           class="btn btn-danger w-100 rounded-3">
+
+                            Delete
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    }
+
+</div>

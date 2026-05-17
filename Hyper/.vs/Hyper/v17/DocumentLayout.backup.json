@@ -1,0 +1,1261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Migrations\\20260517184445_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260517184445_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\transaction\\pdfreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\transaction\\pdfreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\report\\transactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\report\\transactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\report\\production.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\report\\production.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\report\\lowstock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\report\\lowstock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\report\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\report\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\report\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\report\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\report\\exportpdfproduction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\report\\exportpdfproduction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\report\\exportpdfinventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\report\\exportpdfinventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\rawmaterials\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\rawmaterials\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\rawmaterials\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\rawmaterials\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\rawmaterials\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\rawmaterials\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\rawmaterials\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\rawmaterials\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\rawmaterials\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\rawmaterials\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productmaterial\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productmaterial\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productmaterial\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productmaterial\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productmaterial\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productmaterial\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productmaterial\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productmaterial\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productmaterial\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productmaterial\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productionorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productionorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productionorder\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productionorder\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productionorder\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productionorder\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productionorder\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productionorder\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\productionorder\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\productionorder\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\rawmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\rawmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\productmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\productmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\productionorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\productionorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\my_appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\my_appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\inventorytransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\inventorytransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\rawmaterialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\rawmaterialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\productmaterialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\productmaterialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\productionordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\productionordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\view model\\productmaterialvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:view model\\productmaterialvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\view model\\productionordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:view model\\productionordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\view model\\inventorytransactionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:view model\\inventorytransactionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\view model\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:view model\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\impelmantation\\productmaterialrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\impelmantation\\productmaterialrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\impelmantation\\rawmaterialrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\impelmantation\\rawmaterialrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\impelmantation\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\impelmantation\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\impelmantation\\productionorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\impelmantation\\productionorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\interfaces\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\interfaces\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\interfaces\\irawmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\interfaces\\irawmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\interfaces\\iproductmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\interfaces\\iproductmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\interfaces\\iproductionorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\interfaces\\iproductionorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\interfaces\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\interfaces\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|c:\\users\\basil\\onedrive\\desktop\\hyper\\repo\\impelmantation\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D40A8E7-7E1D-4498-8268-7071732D5118}|Hyper.csproj|solutionrelative:repo\\impelmantation\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260517184445_Init.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Migrations\\20260517184445_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260517184445_Init.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Migrations\\20260517184445_Init.cs",
+              "RelativeToolTip": "Migrations\\20260517184445_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:44:45.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:43:30.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "Views\\User\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:42:59.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Details.cshtml",
+              "RelativeToolTip": "Views\\User\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:42:44.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Delete.cshtml",
+              "RelativeToolTip": "Views\\User\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:42:40.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:35:56.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "Views\\User\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:42:33.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:40:00.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Transaction\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Transaction\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Transaction\\Index.cshtml",
+              "RelativeToolTip": "Views\\Transaction\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:42:49.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PDFReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Transaction\\PDFReport.cshtml",
+              "RelativeDocumentMoniker": "Views\\Transaction\\PDFReport.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Transaction\\PDFReport.cshtml",
+              "RelativeToolTip": "Views\\Transaction\\PDFReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:42:23.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-17T18:41:39.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-17T18:41:30.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Transactions.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Transactions.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\Transactions.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Transactions.cshtml",
+              "RelativeToolTip": "Views\\Report\\Transactions.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:37.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Production.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Production.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\Production.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Production.cshtml",
+              "RelativeToolTip": "Views\\Report\\Production.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:33.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LowStock.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\LowStock.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\LowStock.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\LowStock.cshtml",
+              "RelativeToolTip": "Views\\Report\\LowStock.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:29.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Inventory.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Inventory.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\Inventory.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Inventory.cshtml",
+              "RelativeToolTip": "Views\\Report\\Inventory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:24.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\Index.cshtml",
+              "RelativeToolTip": "Views\\Report\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:21.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExportPDFProduction.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\ExportPDFProduction.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\ExportPDFProduction.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\ExportPDFProduction.cshtml",
+              "RelativeToolTip": "Views\\Report\\ExportPDFProduction.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:17.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExportPDFInventory.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\ExportPDFInventory.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\ExportPDFInventory.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Report\\ExportPDFInventory.cshtml",
+              "RelativeToolTip": "Views\\Report\\ExportPDFInventory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:12.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\RawMaterials\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Index.cshtml",
+              "RelativeToolTip": "Views\\RawMaterials\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:09.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\RawMaterials\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Edit.cshtml",
+              "RelativeToolTip": "Views\\RawMaterials\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:08.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\RawMaterials\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Details.cshtml",
+              "RelativeToolTip": "Views\\RawMaterials\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:06.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\RawMaterials\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Delete.cshtml",
+              "RelativeToolTip": "Views\\RawMaterials\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:04.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\RawMaterials\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\RawMaterials\\Create.cshtml",
+              "RelativeToolTip": "Views\\RawMaterials\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:39:02.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductMaterial\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Index.cshtml",
+              "RelativeToolTip": "Views\\ProductMaterial\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:56.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductMaterial\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Edit.cshtml",
+              "RelativeToolTip": "Views\\ProductMaterial\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:53.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductMaterial\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Details.cshtml",
+              "RelativeToolTip": "Views\\ProductMaterial\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:50.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductMaterial\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Delete.cshtml",
+              "RelativeToolTip": "Views\\ProductMaterial\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:46.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductMaterial\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductMaterial\\Create.cshtml",
+              "RelativeToolTip": "Views\\ProductMaterial\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:42.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductionOrder\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Index.cshtml",
+              "RelativeToolTip": "Views\\ProductionOrder\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:36.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductionOrder\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Edit.cshtml",
+              "RelativeToolTip": "Views\\ProductionOrder\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:32.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductionOrder\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Details.cshtml",
+              "RelativeToolTip": "Views\\ProductionOrder\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:28.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductionOrder\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Delete.cshtml",
+              "RelativeToolTip": "Views\\ProductionOrder\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:24.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductionOrder\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\ProductionOrder\\Create.cshtml",
+              "RelativeToolTip": "Views\\ProductionOrder\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:20.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:16.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:08.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:05.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:38:03.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:37:59.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:37:56.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T18:37:37.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-17T18:26:24.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "My_AppContext.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\My_AppContext.cs",
+              "RelativeDocumentMoniker": "Models\\My_AppContext.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\My_AppContext.cs",
+              "RelativeToolTip": "Models\\My_AppContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:14:55.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:15:01.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ProductionOrder.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\ProductionOrder.cs",
+              "RelativeDocumentMoniker": "Models\\ProductionOrder.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\ProductionOrder.cs",
+              "RelativeToolTip": "Models\\ProductionOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:15:03.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\ProductMaterial.cs",
+              "RelativeDocumentMoniker": "Models\\ProductMaterial.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\ProductMaterial.cs",
+              "RelativeToolTip": "Models\\ProductMaterial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:16:44.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RawMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\RawMaterial.cs",
+              "RelativeDocumentMoniker": "Models\\RawMaterial.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\RawMaterial.cs",
+              "RelativeToolTip": "Models\\RawMaterial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:16:37.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:16:31.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "InventoryTransaction.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\InventoryTransaction.cs",
+              "RelativeDocumentMoniker": "Models\\InventoryTransaction.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\InventoryTransaction.cs",
+              "RelativeToolTip": "Models\\InventoryTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:16:53.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:16:58.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:23:45.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:23:35.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:23:27.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RawMaterialsController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\RawMaterialsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RawMaterialsController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\RawMaterialsController.cs",
+              "RelativeToolTip": "Controllers\\RawMaterialsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:23:17.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:18:57.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:19:01.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ProductionOrderController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ProductionOrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductionOrderController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ProductionOrderController.cs",
+              "RelativeToolTip": "Controllers\\ProductionOrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:18:59.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ProductMaterialController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ProductMaterialController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductMaterialController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\ProductMaterialController.cs",
+              "RelativeToolTip": "Controllers\\ProductMaterialController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:19:24.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:17:17.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ProductMaterialVM.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\ProductMaterialVM.cs",
+              "RelativeDocumentMoniker": "View Model\\ProductMaterialVM.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\ProductMaterialVM.cs",
+              "RelativeToolTip": "View Model\\ProductMaterialVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:18:37.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ProductionOrderVM.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\ProductionOrderVM.cs",
+              "RelativeDocumentMoniker": "View Model\\ProductionOrderVM.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\ProductionOrderVM.cs",
+              "RelativeToolTip": "View Model\\ProductionOrderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:18:31.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "InventoryTransactionVM.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\InventoryTransactionVM.cs",
+              "RelativeDocumentMoniker": "View Model\\InventoryTransactionVM.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\InventoryTransactionVM.cs",
+              "RelativeToolTip": "View Model\\InventoryTransactionVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:18:23.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "DashboardVM.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\DashboardVM.cs",
+              "RelativeDocumentMoniker": "View Model\\DashboardVM.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\View Model\\DashboardVM.cs",
+              "RelativeToolTip": "View Model\\DashboardVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:18:14.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ProductMaterialRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\ProductMaterialRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Impelmantation\\ProductMaterialRepo.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\ProductMaterialRepo.cs",
+              "RelativeToolTip": "Repo\\Impelmantation\\ProductMaterialRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:20:03.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "RawMaterialRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\RawMaterialRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Impelmantation\\RawMaterialRepo.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\RawMaterialRepo.cs",
+              "RelativeToolTip": "Repo\\Impelmantation\\RawMaterialRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:20:25.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ProductRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\ProductRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Impelmantation\\ProductRepo.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\ProductRepo.cs",
+              "RelativeToolTip": "Repo\\Impelmantation\\ProductRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:20:16.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ProductionOrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\ProductionOrderRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Impelmantation\\ProductionOrderRepo.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\ProductionOrderRepo.cs",
+              "RelativeToolTip": "Repo\\Impelmantation\\ProductionOrderRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:19:44.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IUser.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IUser.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IUser.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:21:16.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IRawMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IRawMaterial.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IRawMaterial.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IRawMaterial.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IRawMaterial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:21:08.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IProductMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IProductMaterial.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IProductMaterial.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IProductMaterial.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IProductMaterial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:21:00.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "IProductionOrder.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IProductionOrder.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IProductionOrder.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IProductionOrder.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IProductionOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:20:51.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IProduct.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IProduct.cs",
+              "RelativeDocumentMoniker": "Repo\\Interfaces\\IProduct.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Interfaces\\IProduct.cs",
+              "RelativeToolTip": "Repo\\Interfaces\\IProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:20:45.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\UserRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\Impelmantation\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\basil\\OneDrive\\Desktop\\Hyper\\Repo\\Impelmantation\\UserRepo.cs",
+              "RelativeToolTip": "Repo\\Impelmantation\\UserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:20:35.482Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

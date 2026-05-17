@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hyper Factory System</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+
+    <div class="main-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-industry"></i>
+                </div>
+
+                <div>
+                    <h3>Hyper</h3>
+                    <span>Factory System</span>
+                </div>
+            </div>
+
+
+            <ul class="sidebar-links">
+
+                <li>
+                    <a asp-controller="Dashboard" asp-action="Index" class="active-link">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Product" asp-action="Index">
+                        <i class="fa-solid fa-box"></i>
+                        <span>Products</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="RawMaterials" asp-action="Index">
+                        <i class="fa-solid fa-cubes"></i>
+                        <span>Raw Materials</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="ProductMaterial" asp-action="Index">
+                        <i class="fa-solid fa-box"></i>
+                        <span>Products Material</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="ProductionOrder" asp-action="Index">
+                        <i class="fa-solid fa-gears"></i>
+                        <span>Production Orders</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Transaction" asp-action="Index">
+                        <i class="fa-solid fa-warehouse"></i>
+                        <span>Transaction</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Report" asp-action="Index">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        <span>Reports</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="User" asp-action="Index">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Users</span>
+                    </a>
+                </li>
+                @* 
+                <li>
+                    <a asp-controller="Expenses" asp-action="Index">
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                        <span>Expenses</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Settings" asp-action="Index">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+ *@
+            </ul>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <div class="content-area">
+
+            <!-- Top Navbar -->
+            <nav class="top-navbar">
+
+                <div>
+                    <h4 class="page-title">Hyper Factory Dashboard</h4>
+                </div>
+
+                <div class="navbar-right">
+                    <form asp-action="Index" asp-controller="User">
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" name="search" placeholder="Search By User Name..." />
+                        </div>
+                    </form>
+
+
+                    <button class="notification-btn">
+                        <i class="fa-regular fa-bell"></i>
+                    </button>
+
+                    <div class="user-profile">
+                        <img src="https://i.pravatar.cc/45" alt="User" />
+
+                        <div>
+                            <div class="user-name">Manager</div>
+                            <small>Administrator</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </nav>
+
+
+            <!-- Page Content -->
+            <main class="page-content">
+                @RenderBody()
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // المسار الحالي للصفحة (مثال: /Users/Index أو /Dashboard)
+            const currentPath = window.location.pathname;
+
+            // اختيار جميع الروابط في القائمة الجانبية
+            const menuLinks = document.querySelectorAll('.sidebar-links a');
+
+            // إزالة الوضع النشط من جميع الروابط أولاً
+            menuLinks.forEach(link => {
+                link.classList.remove('active-link');
+            });
+
+            // ثم إضافة الوضع النشط للرابط الذي يطابق المسار الحالي
+            menuLinks.forEach(link => {
+                // الحصول على مسار الرابط من خاصية href
+                let linkPath = new URL(link.href, window.location.origin).pathname;
+
+                // مقارنة المسار الحالي مع مسار الرابط (مع مراعاة إزالة الشرطة المائلة الأخيرة إن وجدت)
+                const normalizePath = (path) => path.replace(/\/$/, '');
+                if (normalizePath(linkPath) === normalizePath(currentPath)) {
+                    link.classList.add('active-link');
+                }
+            });
+        });
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

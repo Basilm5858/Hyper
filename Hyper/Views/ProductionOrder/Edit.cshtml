@@ -1,0 +1,158 @@
+﻿@model Hyper.View_Model.ProductionOrderVM
+
+@{
+    ViewData["Title"] = "Edit Production Order";
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-7">
+
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+
+            <div class="bg-warning p-4">
+
+                <h2 class="fw-bold mb-1 text-dark">
+                    Edit Production Order
+                </h2>
+
+                <p class="mb-0 text-dark">
+                    Update production process
+                </p>
+
+            </div>
+
+            <div class="card-body p-5">
+
+                <form asp-action="Edit">
+
+                    <input type="hidden" asp-for="Id" />
+
+                    <!-- Product -->
+
+                    <div class="mb-4">
+
+                        <label class="form-label fw-semibold mb-2">
+
+                            Product
+
+                        </label>
+
+                        <select asp-for="ProductId"
+                                class="form-select form-select-lg rounded-3 shadow-sm">
+
+                            @foreach (var item in Model.Products)
+                            {
+                                if (item.Id == Model.ProductId)
+                                {
+                                    <option value="@item.Id" selected>
+                                        @item.Name
+                                    </option>
+                                }
+                                else
+                                {
+                                    <option value="@item.Id">
+                                        @item.Name
+                                    </option>
+                                }
+                            }
+
+                        </select>
+
+                    </div>
+
+                    <!-- Quantity -->
+
+                    <div class="mb-4">
+
+                        <label class="form-label fw-semibold mb-2">
+
+                            Quantity To Produce
+
+                        </label>
+
+                        <input asp-for="QuantityToProduce"
+                               required
+                               class="form-control form-control-lg rounded-3 shadow-sm" />
+                    </div>
+
+                    <!-- Status -->
+
+                    <div class="mb-4">
+
+                        <label class="form-label fw-semibold mb-2">
+
+                            Status
+
+                        </label>
+
+                        <select asp-for="Status"
+                                class="form-select form-select-lg rounded-3 shadow-sm">
+
+                            <option value="Pending">
+                                Pending
+                            </option>
+
+                            <option value="InProgress">
+                                In Progress
+                            </option>
+
+                            <option value="Completed">
+                                Completed
+                            </option>
+
+                            <option value="Cancelled">
+                                Cancelled
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Notes -->
+
+                    <div class="mb-4">
+
+                        <label class="form-label fw-semibold mb-2">
+
+                            Notes
+
+                        </label>
+
+                        <textarea asp-for="Notes"
+                                  required
+                                  rows="4"
+                                  class="form-control rounded-3 shadow-sm"></textarea>
+
+                    </div>
+
+                    <!-- Buttons -->
+
+                    <div class="d-flex gap-3 mt-5">
+
+                        <button type="submit"
+                                class="btn btn-warning px-5 py-3 rounded-3 shadow-sm">
+
+                            <i class="fa-solid fa-pen-to-square me-2"></i>
+                            Update Order
+
+                        </button>
+
+                        <a asp-action="Index"
+                           class="btn btn-light border px-5 py-3 rounded-3">
+
+                            Cancel
+
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,235 @@
+﻿@model Hyper.Models.ProductionOrder
+
+@{
+    ViewData["Title"] = "Production Order Details";
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-8">
+
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+
+            <!-- Header -->
+
+            <div class="bg-info text-white p-4">
+
+                <h2 class="fw-bold mb-1">
+                    Production Order Details
+                </h2>
+
+                <p class="mb-0">
+                    Full production order information
+                </p>
+
+            </div>
+
+            <!-- Body -->
+
+            <div class="card-body p-5">
+
+                <!-- Product -->
+
+                <div class="detail-box mb-4">
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        <div class="icon-box bg-primary">
+
+                            <i class="fa-solid fa-box"></i>
+
+                        </div>
+
+                        <div>
+
+                            <small class="text-muted">
+                                Product
+                            </small>
+
+                            <h4 class="fw-bold mb-0">
+                                @Model.Product.Name
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Quantity -->
+
+                <div class="detail-box mb-4">
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        <div class="icon-box bg-success">
+
+                            <i class="fa-solid fa-layer-group"></i>
+
+                        </div>
+
+                        <div>
+
+                            <small class="text-muted">
+                                Quantity To Produce
+                            </small>
+
+                            <h4 class="fw-bold mb-0">
+                                @Model.QuantityToProduce
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Status -->
+
+                <div class="detail-box mb-4">
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        <div class="icon-box bg-warning">
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <div>
+
+                            <small class="text-muted">
+                                Status
+                            </small>
+
+                            <h4 class="fw-bold mb-0">
+
+                                @if (Model.Status == "Pending")
+                                {
+                                    <span class="badge bg-warning text-dark px-3 py-2">
+                                        Pending
+                                    </span>
+                                }
+                                else if (Model.Status == "Completed")
+                                {
+                                    <span class="badge bg-success px-3 py-2">
+                                        Completed
+                                    </span>
+                                }
+                                else if (Model.Status == "InProgress")
+                                {
+                                    <span class="badge bg-primary px-3 py-2">
+                                        In Progress
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger px-3 py-2">
+                                        Cancelled
+                                    </span>
+                                }
+
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Start Date -->
+
+                <div class="detail-box mb-4">
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        <div class="icon-box bg-dark">
+
+                            <i class="fa-solid fa-calendar"></i>
+
+                        </div>
+
+                        <div>
+
+                            <small class="text-muted">
+                                Start Date
+                            </small>
+
+                            <h4 class="fw-bold mb-0">
+                                @Model.StartDate.ToShortDateString()
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Notes -->
+
+                <div class="detail-box">
+
+                    <small class="text-muted">
+                        Notes
+                    </small>
+
+                    <p class="fw-semibold mt-2 mb-0">
+
+                        @(string.IsNullOrEmpty(Model.Notes)
+                            ? "No Notes Available"
+                            : Model.Notes)
+
+                    </p>
+
+                </div>
+
+                <!-- Buttons -->
+
+                <div class="mt-5 d-flex gap-3">
+
+                    <a asp-action="Edit"
+                       asp-route-id="@Model.Id"
+                       class="btn btn-warning px-5 py-3 rounded-3">
+
+                        <i class="fa-solid fa-pen me-2"></i>
+                        Edit
+
+                    </a>
+
+                    <a asp-action="Index"
+                       class="btn btn-light border px-5 py-3 rounded-3">
+
+                        Back
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+    .detail-box {
+        background: #f8fafc;
+        padding: 25px;
+        border-radius: 20px;
+    }
+
+    .icon-box {
+        width: 60px;
+        height: 60px;
+        border-radius: 16px;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+    }
+
+</style>

@@ -1,0 +1,226 @@
+﻿@* ============================= *@
+@* PDF : Inventory Report *@
+@* Views/Reports/InventoryPDF.cshtml *@
+@* ============================= *@
+
+@model IEnumerable<Hyper.Models.Product>
+
+@{
+	Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <title>
+        Inventory Report
+    </title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            color: #111827;
+            padding: 30px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+            .header h1 {
+                margin: 0;
+                font-size: 34px;
+            }
+
+            .header p {
+                color: gray;
+            }
+
+        .stats {
+            margin-bottom: 25px;
+        }
+
+        .stats-box {
+            display: inline-block;
+            width: 30%;
+            padding: 18px;
+            margin-right: 1%;
+            border-radius: 12px;
+            color: white;
+            text-align: center;
+        }
+
+        .blue {
+            background: #2563eb;
+        }
+
+        .green {
+            background: #059669;
+        }
+
+        .red {
+            background: #dc2626;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+            table th {
+                background: #111827;
+                color: white;
+                padding: 14px;
+                font-size: 15px;
+            }
+
+            table td {
+                padding: 12px;
+                border-bottom: 1px solid #ddd;
+            }
+
+        .badge {
+            padding: 6px 12px;
+            border-radius: 30px;
+            color: white;
+            font-size: 13px;
+        }
+
+        .success {
+            background: #059669;
+        }
+
+        .danger {
+            background: #dc2626;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <h1>
+            Hyper Factory
+        </h1>
+
+        <p>
+            Inventory Report
+        </p>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="stats-box blue">
+
+            <h2>
+                @Model.Count()
+            </h2>
+
+            <p>
+                Total Products
+            </p>
+
+        </div>
+
+        <div class="stats-box green">
+
+            <h2>
+                @Model.Sum(x => x.QuantityInStock)
+            </h2>
+
+            <p>
+                Total Stock
+            </p>
+
+        </div>
+
+        <div class="stats-box red">
+
+            <h2>
+                @Model.Count(x => x.QuantityInStock < 10)
+            </h2>
+
+            <p>
+                Low Stock
+            </p>
+
+        </div>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Cost</th>
+                <th>Stock</th>
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>@item.Id</td>
+
+                    <td>@item.Name</td>
+
+                    <td>$@item.SellingPrice</td>
+
+                    <td>$@item.ProductionCost</td>
+
+                    <td>@item.QuantityInStock</td>
+
+                    <td>
+
+                        @if (item.QuantityInStock < 10)
+                        {
+                            <span class="badge danger">
+
+                                Low Stock
+
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge success">
+
+                                Available
+
+                            </span>
+                        }
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</body>
+
+</html>

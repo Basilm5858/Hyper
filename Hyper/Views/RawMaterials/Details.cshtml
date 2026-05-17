@@ -1,0 +1,63 @@
+﻿@model RawMaterial
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-7">
+
+        <div class="card border-0 shadow-lg rounded-4">
+
+            <div class="card-body p-5">
+
+                <h2 class="fw-bold mb-4">
+                    @Model.Name
+                </h2>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <div class="info-box">
+
+                            <small>Unit</small>
+
+                            <h5>@Model.Unit</h5>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <div class="info-box">
+
+                            <small>Quantity</small>
+
+                            <h5>@Model.QuantityAvailable</h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mt-3">
+
+                    <small>Unit Price</small>
+
+                    <h5>@Model.UnitPrice EGP</h5>
+
+                </div>
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning px-5 py-2 rounded-3">
+                    Edit
+                </a> |
+                <a asp-action="Index"
+                   class="btn btn-secondary px-5 py-2 rounded-3">
+					Back to Row Materials
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

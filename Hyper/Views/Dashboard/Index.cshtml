@@ -1,0 +1,602 @@
+﻿@model Hyper.View_Model.DashboardVM
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="container-fluid">
+
+    <!-- Header -->
+
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+
+        <div>
+
+            <h1 class="fw-bold dashboard-title">
+
+                Hyper Factory Dashboard
+
+            </h1>
+
+            <p class="text-muted mb-0">
+
+                Welcome back 👋 Here's your factory overview
+
+            </p>
+
+        </div>
+
+        <div class="dashboard-date">
+
+            <i class="fa-solid fa-calendar-days me-2"></i>
+
+            @DateTime.Now.ToString("dddd, dd MMM yyyy")
+
+        </div>
+
+    </div>
+
+    <!-- Stats Cards -->
+
+    <div class="row g-4 mb-5">
+
+        <!-- Products -->
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="stats-card blue-card">
+
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <div>
+
+                        <p class="stats-title">
+
+                            Products
+
+                        </p>
+
+                        <h2 class="stats-number">
+
+                            @Model.TotalProducts
+
+                        </h2>
+
+                    </div>
+
+                    <div class="stats-icon">
+
+                        <i class="fa-solid fa-box"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Raw Materials -->
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="stats-card green-card">
+
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <div>
+
+                        <p class="stats-title">
+
+                            Raw Materials
+
+                        </p>
+
+                        <h2 class="stats-number">
+
+                            @Model.TotalRawMaterials
+
+                        </h2>
+
+                    </div>
+
+                    <div class="stats-icon">
+
+                        <i class="fa-solid fa-cubes"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Orders -->
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="stats-card orange-card">
+
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <div>
+
+                        <p class="stats-title">
+
+                            Production Orders
+
+                        </p>
+
+                        <h2 class="stats-number">
+
+                            @Model.TotalProductionOrders
+
+                        </h2>
+
+                    </div>
+
+                    <div class="stats-icon">
+
+                        <i class="fa-solid fa-industry"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Transactions -->
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="stats-card dark-card">
+
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <div>
+
+                        <p class="stats-title">
+
+                            Transactions
+
+                        </p>
+
+                        <h2 class="stats-number">
+
+                            @Model.TotalTransactions
+
+                        </h2>
+
+                    </div>
+
+                    <div class="stats-icon">
+
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+
+    <div class="row g-4 mb-5">
+
+        <!-- Bar Chart -->
+
+        <div class="col-lg-8">
+
+            <div class="dashboard-card">
+
+                <div class="card-header-custom">
+
+                    <h4 class="fw-bold mb-0">
+
+                        Production Analytics
+
+                    </h4>
+
+                </div>
+
+                <div class="p-4">
+
+                    <canvas id="productionChart"
+                            height="110"></canvas>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Doughnut -->
+
+        <div class="col-lg-4">
+
+            <div class="dashboard-card">
+
+                <div class="card-header-custom">
+
+                    <h4 class="fw-bold mb-0">
+
+                        Stock Overview
+
+                    </h4>
+
+                </div>
+
+                <div class="p-4">
+
+                    <canvas id="stockChart"></canvas>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Low Stock + Transactions -->
+
+    <div class="row g-4">
+
+        <!-- Low Stock -->
+
+        <div class="col-lg-4">
+
+            <div class="dashboard-card h-100">
+
+                <div class="card-header-custom">
+
+                    <h4 class="fw-bold mb-0 text-danger">
+
+                        <i class="fa-solid fa-triangle-exclamation me-2"></i>
+
+                        Low Stock Alerts
+
+                    </h4>
+
+                </div>
+
+                <div class="p-4">
+
+                    @if (Model.LowStockMaterials.Any())
+                    {
+                        @foreach (var item in Model.LowStockMaterials)
+                        {
+                            <div class="alert-item">
+
+                                <div>
+
+                                    <h6 class="fw-bold mb-1">
+
+                                        @item.Name
+
+                                    </h6>
+
+                                    <small class="text-muted">
+
+                                        Remaining:
+                                        @item.QuantityAvailable
+
+                                    </small>
+
+                                </div>
+
+                                <span class="badge bg-danger">
+
+                                    Low
+
+                                </span>
+
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="text-center py-5">
+
+                            <i class="fa-solid fa-circle-check text-success"
+                               style="font-size:60px;"></i>
+
+                            <h5 class="mt-3">
+
+                                Everything is good
+
+                            </h5>
+
+                        </div>
+                    }
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Transactions -->
+
+        <div class="col-lg-8">
+
+            <div class="dashboard-card">
+
+                <div class="card-header-custom">
+
+                    <h4 class="fw-bold mb-0">
+
+                        Recent Transactions
+
+                    </h4>
+
+                </div>
+
+                <div class="table-responsive">
+
+                    <table class="table align-middle mb-0">
+
+                        <thead class="table-light">
+
+                            <tr>
+
+                                <th>ID</th>
+
+                                <th>Type</th>
+
+                                <th>Name</th>
+
+                                <th>Qty</th>
+
+                                <th>Date</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            @foreach (var item in Model.RecentTransactions)
+                            {
+                                <tr>
+
+                                    <td>
+
+                                        #@item.Id
+
+                                    </td>
+
+                                    <td>
+
+                                        @if (item.Type == "ProductionIn")
+                                        {
+                                            <span class="badge bg-success">
+
+                                                Production In
+
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">
+
+                                                Production Out
+
+                                            </span>
+                                        }
+
+                                    </td>
+
+                                    <td>
+
+                                        @(item.Product != null
+                                            ? item.Product.Name
+                                            : item.RawMaterial.Name)
+
+                                    </td>
+
+                                    <td>
+
+                                        @item.Quantity
+
+                                    </td>
+
+                                    <td>
+
+                                        @item.TransactionDate
+                                        .ToShortDateString()
+
+                                    </td>
+
+                                </tr>
+                            }
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Charts Script -->
+
+<script>
+
+    // Bar Chart
+
+    const ctx = document
+        .getElementById('productionChart');
+
+    new Chart(ctx, {
+
+        type: 'bar',
+
+        data: {
+
+            labels: [
+                'Products',
+                'Materials',
+                'Orders',
+                'Transactions'
+            ],
+
+            datasets: [{
+
+                label: 'Factory Analytics',
+
+                data: [
+    @Model.TotalProducts,
+    @Model.TotalRawMaterials,
+    @Model.TotalProductionOrders,
+    @Model.TotalTransactions
+                ],
+
+                borderRadius: 12
+
+            }]
+
+        }
+
+    });
+
+    // Doughnut Chart
+
+    const stock = document
+        .getElementById('stockChart');
+
+    new Chart(stock, {
+
+        type: 'doughnut',
+
+        data: {
+
+            labels: [
+                'Products',
+                'Materials'
+            ],
+
+            datasets: [{
+
+                data: [
+    @Model.TotalProducts,
+    @Model.TotalRawMaterials
+                ]
+
+            }]
+
+        }
+
+    });
+
+</script>
+
+<style>
+
+    body {
+        background: #f4f7fb;
+    }
+
+    .dashboard-title {
+        font-size: 38px;
+        color: #111827;
+    }
+
+    .dashboard-date {
+        background: white;
+        padding: 14px 20px;
+        border-radius: 16px;
+        box-shadow: 0 5px 20px rgba(0,0,0,.05);
+        font-weight: 600;
+    }
+
+    .stats-card {
+        padding: 30px;
+        border-radius: 28px;
+        color: white;
+        box-shadow: 0 15px 35px rgba(0,0,0,.08);
+        transition: .3s;
+    }
+
+    .stats-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .blue-card {
+        background: linear-gradient(135deg,#2563eb,#1e40af);
+    }
+
+    .green-card {
+        background: linear-gradient(135deg,#10b981,#047857);
+    }
+
+    .orange-card {
+        background: linear-gradient(135deg,#f59e0b,#d97706);
+    }
+
+    .dark-card {
+        background: linear-gradient(135deg,#111827,#374151);
+    }
+
+    .stats-title {
+        font-size: 17px;
+        opacity: .9;
+    }
+
+    .stats-number {
+        font-size: 42px;
+        font-weight: bold;
+    }
+
+    .stats-icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 20px;
+        background: rgba(255,255,255,.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+    }
+
+    .dashboard-card {
+        background: white;
+        border-radius: 28px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,.05);
+    }
+
+    .card-header-custom {
+        padding: 22px 28px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .alert-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px;
+        border-radius: 18px;
+        background: #fff5f5;
+        margin-bottom: 16px;
+    }
+
+</style>

@@ -1,0 +1,160 @@
+﻿@model IEnumerable<Hyper.Models.Product>
+
+@{
+    ViewData["Title"] = "Low Stock Report";
+}
+
+<div class="container-fluid">
+
+    <!-- Header -->
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+
+            <h1 class="fw-bold text-danger">
+
+                Low Stock Report
+
+            </h1>
+
+            <p class="text-muted mb-0">
+
+                Products close to shortage
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Alert -->
+
+    <div class="alert alert-danger rounded-4 shadow-sm mb-4">
+
+        <i class="fa-solid fa-triangle-exclamation me-2"></i>
+
+        Warning:
+        @Model.Count()
+        products are running low in stock
+
+    </div>
+
+    <!-- Table -->
+
+    <div class="card border-0 shadow-lg rounded-5 overflow-hidden">
+
+        <div class="card-body p-0">
+
+            <table class="table align-middle table-hover mb-0">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th class="ps-4">#</th>
+
+                        <th>Product</th>
+
+                        <th>Stock</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+
+                            <td class="ps-4 fw-bold text-danger">
+
+                                #@item.Id
+
+                            </td>
+
+                            <td>
+
+                                <div class="d-flex align-items-center gap-3">
+
+                                    <div class="danger-icon">
+
+                                        <i class="fa-solid fa-box"></i>
+
+                                    </div>
+
+                                    <div>
+
+                                        <h6 class="fw-bold mb-0">
+
+                                            @item.Name
+
+                                        </h6>
+
+                                        <small class="text-muted">
+
+                                            Product
+
+                                        </small>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="badge bg-danger px-3 py-2 rounded-pill">
+
+                                    @item.QuantityInStock
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <span class="badge bg-dark px-3 py-2 rounded-pill">
+
+                                    Critical
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+    body {
+        background: #f4f7fb;
+    }
+
+    .danger-icon {
+        width: 55px;
+        height: 55px;
+        border-radius: 16px;
+        background: #dc2626;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+    }
+
+</style>
